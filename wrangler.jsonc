@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers settings. The build adds the rest (entry file, assets) in .output/server.
+  // The name is also the first part of the free address: <name>.<your-subdomain>.workers.dev
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "bharat-darshan",
+  "compatibility_date": "2026-12-23",
+  "observability": { "enabled": true },
+}
